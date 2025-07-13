@@ -1,1 +1,1 @@
-Content © Shadowveil StudioZ. Please don’t steal our vibes ✨
+Chromogram © Shadowveil StudioZ. Please don’t steal our vibes ✨
